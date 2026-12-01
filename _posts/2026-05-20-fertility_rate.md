@@ -48,7 +48,7 @@ This metric is called the ***(crude) birth rate*** (BR). Since both BR and TFR a
 
 #### Wrong approach 3: Confusing TFR with GFR
 
-Ok, what if we focused on women of reproductive age instead? Such a metric is called the ***general fertility rate*** (GFR), which usually considers women between the ages of 15 and 49, at least according to the WHO. Unfortunately… problems:
+Ok, what if we focused on women of reproductive age instead? Such a metric is called the ***general fertility rate*** (GFR), which usually considers women between the ages of 15 and 49, at least according to the WHO. Unfortunately... problems:
 
 - One could argue the range is somewhat arbitrary, since a randomly chosen woman aged 48 is, statistically speaking, far less likely to give birth than one aged 28. We could assign some weights to each age group to account for that, but then, GFR would become convoluted and even more arbitrary.
 
@@ -91,15 +91,15 @@ In fires of failed experiments and doubts we forged a metric that satisfies seve
 
 2) It can't be skewed by over- or underrepresentation of certain age cohorts.
 
-3) It's easy to interpret… 
+3) It's easy to interpret... 
 
-…but alas, even TFR prepared some pitfalls for us. The following three misconceptions are the ones I encountered most often.
+...but alas, even TFR prepared some pitfalls for us. The following three misconceptions are the ones I encountered most often.
 
 
 
 ### **Myth 1:** If TFR sits below ~2.1, then the population of a country decreases.
 
-The value of 2.1 refers to what's called the ***replacement rate***. I admit the title of this section is a bit provocative, because it's not really a myth… in the long run! And it might take decades before we see any 'long run'. It turns out that, locally, many interesting and counterintuitive scenarios may occur.
+The value of 2.1 refers to what's called the ***replacement rate***. I admit the title of this section is a bit provocative, because it's not really a myth... in the long run! And it might take decades before we see any 'long run'. It turns out that, locally, many interesting and counterintuitive scenarios may occur.
 
 Let us begin by stating the obvious: 
 

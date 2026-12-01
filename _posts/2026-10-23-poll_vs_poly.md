@@ -17,7 +17,7 @@ title: "Pollsters vs Polymarket"
 
 The great battle between statistics against the wisdom of the crowd. Who wins?
 
-Recently, I came across a paper *Are Betting Markets Better than Polling in Predicting Political Elections?* written by Cutting, Hughes-Berheim, Johnson, Baroud, and Brett Goldstein. The authors analyzed the accuracy of polls conducted during the 2024 Trump vs Harris US election and compare it to the probability of winning for each of the candidates implied by Polymarket.
+Recently, I came across a paper *"Are Betting Markets Better than Polling in Predicting Political Elections?"* written by Cutting, Hughes-Berheim, Johnson, Baroud, and Brett Goldstein. The authors analyzed the accuracy of polls conducted during the 2024 Trump vs Harris US election and compare it to the probability of winning for each of the candidates implied by Polymarket.
 
 The case of the US elections suggested that people might have been 'onto something' and perhaps were (consciously or not) aware of some subtleties undetectable via traditional polling methods. On the other hand, though, they might've simply been lucky. I genuinely couldn't tell, so I decided to put this hypothesis to a little test.
 
@@ -149,7 +149,7 @@ The colours in this table were chosen rather arbitrarily. In the APM column, we 
 
 I'll leave the final verdict to the reader. If I were forced to claim anything more concrete, I'd point out that apparently if the chances look roughly 50/50, they might indeed be 50/50, and no one truly knows what will happen. Of course, the sample size is bordeline non-existent, so any confidence here would be premature.
 
-I am, however, genuinely impressed by how well Polymarket fared in Bolivia's case. I am far from an expert on Bolivian politics, so I can't tell whether the source of the discrepancy is some unusual restriction imposed upon pollsters or a massive, rapid shift in sentiment.
+I am, however, genuinely impressed by how well Polymarket fared in Bolivia's case. I am far from an expert on Bolivian politics, so I can't tell whether the source of the discrepancy was some unusual restriction imposed upon pollsters or a massive, rapid shift in sentiment.
 
 Another interesting case is Peru, where the wave function of Polymarket failed to collapse even a full day after election day when an "80% to ~25% to 70%" rollercoaster occurred. 
 

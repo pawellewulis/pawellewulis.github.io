@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Chessification of Mathematics | </title>
+
+  <link rel="stylesheet" href="/assets/main.css?v=2">
+  <link rel="stylesheet" href="/assets/main.css">
+  <link rel="alternate"
+        type="application/atom+xml"
+        title=""
+        href="/feed.xml">
+
+  <!-- MathJax -->
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']],
+        processEscapes: true
+      },
+      options: {
+        skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+      }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+  <!-- Privacy-friendly analytics by Plausible -->
+  <script defer data-domain="pavellev.blog" src="https://plausible.io/js/script.js"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+
+</head>
+<body><header class="site-header" role="banner">
+
+  <div class="wrapper"><a class="site-title" rel="author" href="/"></a><nav class="site-nav">
+        <input type="checkbox" id="nav-trigger" class="nav-trigger" />
+        <label for="nav-trigger">
+          <span class="menu-icon">
+            <svg viewBox="0 0 18 15" width="18px" height="15px">
+              <path d="M18,1.484c0,0.82-0.665,1.484-1.484,1.484H1.484C0.665,2.969,0,2.304,0,1.484l0,0C0,0.665,0.665,0,1.484,0 h15.032C17.335,0,18,0.665,18,1.484L18,1.484z M18,7.516C18,8.335,17.335,9,16.516,9H1.484C0.665,9,0,8.335,0,7.516l0,0 c0-0.82,0.665-1.484,1.484-1.484h15.032C17.335,6.031,18,6.696,18,7.516L18,7.516z M18,13.516C18,14.335,17.335,15,16.516,15H1.484 C0.665,15,0,14.335,0,13.516l0,0c0-0.82,0.665-1.483,1.484-1.483h15.032C17.335,12.031,18,12.695,18,13.516L18,13.516z"/>
+            </svg>
+          </span>
+        </label>
+
+        <div class="trigger"><a class="page-link" href="/">Home</a><a class="page-link" href="/about/">About</a></div>
+      </nav></div>
+</header>
+<main class="page-content" aria-label="Content">
+      <div class="wrapper">
+        <article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
+
+  <header class="post-header">
+    <h1 class="post-title p-name" itemprop="name headline">Chessification of Mathematics</h1>
+    <p class="post-meta">
+      <time class="dt-published" datetime="2026-11-30T00:00:00+01:00" itemprop="datePublished">
+        Nov 30, 2026
+      </time></p>
+  </header>
+
+  <div class="post-content e-content" itemprop="articleBody">
+    <figure style="max-width: 800px; margin: 1.5em auto; text-align: right;">
+  <img src="/assets/img/chessification/the_turk_3.png" alt="Pollsters vs Polymarket" style="width: 100%; display: block;" />
+  <figcaption style="font-size: 0.8em; color: #000;">
+    Antoni Uniechowski, <em>Napoleon Playing Chess Against the Mechanical Turk</em> (1956)
+  </figcaption>
+</figure>
+
+<p>In early September of 2026, it was announced by OpenAI that their internal model solved a problem related to singularities of the Navier–Stokes equations. Before seriously reflecting on the consequences, I wanted to feel the weight of the moment for a bit. As an emotional creature, I decided to make it more dramatic and put on <em>“Twilight of the Gods”</em> by Bathory, a piece I liked a lot during my more turbulent teenage years.</p>
+
+<p>It was also, I believe, the first time anyone from outside of mathematics asked me about any of the Millennium Problems that are not the Riemann Hypothesis:</p>
+
+<div style="margin: 1.5em 2em; font-style: italic;">
+  <p>
+    Hey! I've heard about some big math thing. Navier&ndash;Stokes, right?
+  </p>
+</div>
+
+<p>A short period of hesitation within the community followed: “Was that a fluke?”, “We’ve already had the Córdoba–Martínez–Zoroa program, so maybe we weren’t that far anyway?”, and, of course, the most controversial “Aren’t the labs trained on ideas provided by mathematicians during their conversations?”</p>
+
+<p>A few weeks later, an avalanche of numerous powerful results obtained either by AI or an AI-human collaboration was bestowed upon us. The saga culminated in a proof of the Riemann hypothesis that instantly became a symbol of what mathematics is about in 2026. Constantinople has fallen.</p>
+
+<p>Of course, what is happening to mathematics has inspired a lot of pound-shop philosophy on my part. I am no expert in machine learning, so take all my deliberations with a pile of salt.</p>
+
+<h1 id="closed-feedback-loops">Closed feedback loops</h1>
+
+<p>As I understand it, the machines tackling the hardest math puzzles are not purely LLM-based anymore. These major achievements were possible because of reinforcement learning as another ingredient (see for example <em>“DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning”</em> by Guo, Yang, Zhang, <em>et al.</em>).</p>
+
+<p>In general, there are several domains where we can establish a closed environment for a machine to be trained, trained, and trained again until it reaches mastery in a given area. What we need at a minimum is a well-defined goal, a way to assess if an attempt is successful, and a closed feedback loop. The diagram below summarizes it:</p>
+
+<figure style="max-width: 400px; margin: 0 auto; text-align: center;">
+  <img src="/assets/img/chessification/feedback_triangle.png" alt="" style="width: 100%;" />
+</figure>
+
+<p>Some notable examples involving neural networks could be:</p>
+
+<ul>
+  <li><strong>Chess/Go</strong>: Play a game. $\Longrightarrow$ Did you win? $\Longrightarrow$ Modify the network accordingly.</li>
+  <li><strong>Coding</strong>: Write a snippet executing some task. $\Longrightarrow$ Does it compile? $\Longrightarrow$ Modify.</li>
+  <li><strong>Mathematics</strong>: Write a proof. $\Longrightarrow$ Lean verified? $\Longrightarrow$ You know the drill…</li>
+</ul>
+
+<p>Recent events seem to reinforce (no pun intended) the notion that in well-defined abstract domains there is no fundamental barrier preventing a trained machine from eventually reaching very strong performance. In a way, mathematics has become a victim of its own precision.</p>
+
+<!-- Whether similar RL/LLM combo extends well to areas 
+
+It's yet to be demonstrated that a similar RL/LLM combo extends well to other areas like those involving interacting with the physical world. Entering this rabbit hole is way too much for a single blog post, though. -->
+
+<!-- TODO! -->
+<!-- # Noisy environments
+
+In a way, mathematics became the victim of its purity. A proof is correct or not; no extra friction. A general intuition is that the more noise we add, the lower the achievable ceiling is. For example, computers are so strong at the game of Go these days, because the perfect information paired with the lack of randomness allows them to exploit more structure. Achieving a very high level at poker or StarCraft II was still within reach, but much harder (in fact, under fair conditions computers have never reached undoubtedly superhuman level at SC2).
+
+Another example is market analysis. In Season 3 of Westworld, a superintelligent system Rehoboam was capable of not only predicting the market moves but also shaping them at will.
+
+<div style="margin: 1.5em 2em; font-style: italic;">
+  <p style="margin: 0.3em 0;">DEMPSEY: Which number is it? Low or high?</p>
+  <p style="margin: 0.3em 0;">SERAC: Which one do you want?</p>
+</div>
+
+The key obstacle standing between a machine capable of solving Millennium Prize Problems and making a gorillion dollars via trading is the fact that, unlike mathematics, markets are not static. Profitable signals come and go and are very noisy. Of course, AI-based strategies are very much "a thing" and have a lot of potential, but achieving the level of a crystal ball firmly belongs to science fiction. 
+
+We could also cover the necessity of interacting with the physical world to progress in many areas such as biology or experimental physics, but entering this rabbit hole is way too much for a single blog post. -->
+
+<!-- The presence of noise makes pure mathematics surprisingly more vulnerable to AI domination than trading, which 
+
+- Gathering data and performing tests is slow and/or expensive (biology, physics).
+- The environment might not be static (market analysis).
+- The criteria of success are not precisely defined (art, humanities). -->
+
+<!-- It's yet to be demonstrated that the LLM/RL combo inevitably extends to other disciplines.  -->
+
+<!-- It's yet to be demonstrated that a similar approach works equally well if a problem involves interacting with the physical world, but it's not the point of this post, so I'm not going to enter this rabbit hole. -->
+
+<!-- The key resulting question is which scenario is true:
+
+1) The RL/LLM combo can be extended even to domains where verifying if an attempt is succesful is hard, not clearly defined, time consuming, or all of these at once.  -->
+
+<h1 id="game-tree-of-mathematics">Game tree of mathematics?</h1>
+
+<p>I’ve noticed that in recent months some mathematicians have been looking for wisdom in the world of chess. It’s already been almost 30 years since the victory of Deep Blue over Garry Kasparov, so surely chess players know a thing or two about coexisting with machines being good at something. Now, since a mathematical equivalent of Stockfish or KataGo has appeared, another discipline joins the party.</p>
+
+<p>I fully admit that a few years ago I was on the wrong side of history and I didn’t quite believe that making AI very strong at mathematics would be possible in any foreseeable future. There was a concrete reason for that, though. Board games like chess or Go have a well-defined game tree. At any point, you can consider all the possible moves, all the answers to these moves, and so on. Mathematics… just doesn’t work like that (does it?), it seemed too “wide” to me. Would we be able to navigate such a gigantic tree? It could look somewhat like this:</p>
+
+<figure style="max-width: 500px; margin: 0 auto; text-align: center;">
+  <img src="/assets/img/chessification/gametree.png" alt="" style="width: 100%;" />
+</figure>
+
+<p>Such a tree is not even present explicitly, so my intuition whispered that exploiting it would be a fantasy (by the way, the current models most probably do more than just that). At any step, there is a plethora of silly approaches that lead nowhere. And we haven’t even touched on the fact that choosing good paths strongly depends on what type of problem we study. The “rules” of the game of mathematics themselves vary.</p>
+
+<p>Anyway, at the very least, most of these issues now seem to be conquered, so apparently the “width” of mathematics has never been an obstacle as fundamental as I thought. The guys speculating about automated proof search since the 1950s were right.</p>
+
+<h1 id="convex-hull-of-accumulated-knowledge">Convex hull of accumulated knowledge</h1>
+
+<p>The related claim is that AI excels at combining the existing tools and frameworks in an extremely clever way. Of course, many now dismiss such a view as a way to ‘cope’ with reality and seem convinced that machines will soon be able to go beyond just that (or perhaps already did, depending on how strictly we understand “theory building”). We’re left with the following questions:</p>
+
+<ul>
+  <li>
+    <p>Will AI be able to create coherent and fully fledged mathematical theories?</p>
+  </li>
+  <li>
+    <p>Does AI <strong>need</strong> mathematical theories to make progress? In other words, could it hypothetically derive all these very clever solutions starting with nothing more than the basic axioms of mathematics?</p>
+  </li>
+</ul>
+
+<p>I reckon that yet another chess analogy may fit here: if problem solving is akin to tactics, then theory building resembles strategy. In other words, proving a theorem is a very specific “aim for the head” kind of task, while theories are about establishing firm foundations for future attempts. Identifying meaningful definitions and relationships between notions can result in, say, a 100-page proof being reduced to a significantly shorter one.</p>
+
+<p>Are mathematical theories intermediate constructs, the same way openings, fianchettos, or pawn structures are in chess?</p>
+
+<p>Regardless of what the answers to these questions are, the uncanny ability of AI to combine the existing tools suggests that our accumulated mathematical knowledge might have been strongly star-shaped.</p>
+
+<figure style="max-width: 800px; margin: 0 auto; text-align: center;">
+  <img src="/assets/img/chessification/convex_hull.png" alt="" style="width: 100%; max-width: 500px; display: block; margin: 0 auto;" />
+  <figcaption style="font-size: 0.8em; color: #000;">
+    The green area represents the part of mathematics that we have known.
+    To cover what's blue we don't need to establish any novel tools.
+    The limiting factor is, of course, that it's hard to master many
+    existing branches at the same time, which is required to get there.
+  </figcaption>
+</figure>
+<div style="height: 0.5em;"></div>
+
+<p>A natural consequence would be that after a flood of proofs, a drought could follow (<strong>if</strong> the models need to rely on the existing mathematical theories). It’s just a hypothetical scenario, though, and I’m not brave enough to claim that it will happen. If I did, there is a decent chance that you will laugh at me in 2027.</p>
+
+<h1 id="where-theres-hopium-theres-copium">Where there’s hopium, there’s copium</h1>
+
+<p>In March 2016, AlphaGo won a match against Lee Sedol 4–1, demonstrating to the world the capabilities of reinforcement learning. “What’s next? RTS games? Robotics? Mathematics? Stock market?… Everything?” It’s slightly less known that another generation ot this engine, called AlphaGo Zero (not based on any human games = hence “Zero”), was trained soon afterward and obliterated 100–0 the version that defeated Lee Sedol.</p>
+
+<p>The modern engines are far beyond even AlphaGo Zero. This year, KataGo reached over 14000 Elo on its internal rating scale (what does it even mean at this point?!). How can a slow human mind stand a chance against this?</p>
+
+<p>In 2022, it was discovered that a strategy called the cyclic attack catches KataGo off-guard. Kellin Pelrine, a strong non-professional player, later used this idea and won a match against the engine 14–1. “Whatever, a bug, we can fix that quickly”: yeah, they tried. Many times. People were still finding new exploits. For more info, take a look at <em>“Can Go AIs be adversarially robust?”</em> by Tseng, McLean, Pelrine, Wang, and Gleave.</p>
+
+<p>What about tackling KataGo without any “trickery”? A few months ago, Shin Jin-seo challenged the machine with a 2-stone handicap and won 2–1, a feat considered impossible by some. The pro also expressed willingness to push further.</p>
+
+<p>What moral does this story bring to mathematicians? Perhaps too early to tell, but personally I’d like a scenario where machines can bleed too.</p>
+
+  </div>
+
+
+
+<!-- Share bar -->
+<div class="share-bar" aria-label="Share this post">
+  <span class="share-label">Share</span>
+
+  <button class="share-button" type="button" data-platform="x" aria-label="Share on X" title="Share on X">
+    <span class="share-icon">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M18.901 1.153h3.68l-8.04 9.19L24 22.847h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.831L0 1.153h7.594l5.243 6.932 6.064-6.932zm-1.292 19.492h2.039L6.486 3.24H4.298l13.311 17.405z"/>
+      </svg>
+    </span>
+  </button>
+
+  <button class="share-button" type="button" data-platform="linkedin" aria-label="Share on LinkedIn" title="Share on LinkedIn">
+    <span class="share-icon">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.266 2.37 4.266 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124zM7.119 20.452H3.554V9h3.565v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/>
+      </svg>
+    </span>
+  </button>
+
+  <button class="share-button" type="button" data-platform="facebook" aria-label="Share on Facebook" title="Share on Facebook">
+    <span class="share-icon">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.438H7.078v-3.489h3.047V9.414c0-3.025 1.792-4.697 4.533-4.697 1.313 0 2.686.236 2.686.236v2.971h-1.514c-1.491 0-1.955.931-1.955 1.887v2.262h3.328l-.532 3.489h-2.796V24C19.612 23.094 24 18.1 24 12.073z"/>
+      </svg>
+    </span>
+  </button>
+</div>
+
+<script>
+  document.querySelectorAll(".share-button").forEach((button) => {
+    button.addEventListener("click", () => {
+      const url = encodeURIComponent(window.location.href);
+      const title = encodeURIComponent(document.title);
+      const platform = button.dataset.platform;
+
+      const shareUrls = {
+        x: `https://twitter.com/intent/tweet?url=${url}&text=${title}`,
+        linkedin: `https://www.linkedin.com/sharing/share-offsite/?url=${url}`,
+        facebook: `https://www.facebook.com/sharer/sharer.php?u=${url}`
+      };
+
+      window.open(shareUrls[platform], "_blank", "noopener,noreferrer");
+    });
+  });
+</script>
+
+
+
+</article>
+
+      </div>
+    </main><footer class="site-footer h-card">
+  <data class="u-url" href="/"></data>
+
+  <div class="wrapper">
+
+    <h2 class="footer-heading"></h2>
+
+    <div class="footer-col-wrapper">
+      <div class="footer-col footer-col-1">
+        <ul class="contact-list">
+          <li class="p-name">Paweł</li></ul>
+      </div>
+
+      <div class="footer-col footer-col-2"><ul class="social-media-list"></ul>
+</div>
+
+      <div class="footer-col footer-col-3">
+        <p></p>
+      </div>
+    </div>
+
+  </div>
+
+</footer>
+</body>
+</html>
