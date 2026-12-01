@@ -99,7 +99,7 @@ I fully admit that a few years ago I was on the wrong side of history and I didn
        style="width: 100%;">
 </figure>
 
-Such a tree is not even present explicitly, so my intuition whispered that exploiting it would be a fantasy (by the way, the current models most probably do more than just that). At any step, there is a plethora of silly approaches that lead nowhere. And we haven't even touched on the fact that choosing good paths strongly depends on what type of problem we study. The "rules" of the game of mathematics themselves vary. 
+Such a tree is not even present explicitly, so my intuition whispered that exploiting it would be a fantasy (by the way, the current models most probably do far more than just that). At any step, there is a plethora of silly approaches that lead nowhere. And we haven't even touched on the fact that choosing good paths strongly depends on what type of problem we study. The "rules" of the game of mathematics themselves vary. 
 
 Anyway, at the very least, most of these issues now seem to be conquered, so apparently the "width" of mathematics has never been an obstacle as fundamental as I thought. The guys speculating about automated proof search since the 1950s were right.
 
