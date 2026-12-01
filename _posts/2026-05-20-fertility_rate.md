@@ -2,7 +2,7 @@
 
 layout: post
 
-title: "Fertility Rates Are Tricky"
+title: "Fertility rates are tricky"
 
 ---
 

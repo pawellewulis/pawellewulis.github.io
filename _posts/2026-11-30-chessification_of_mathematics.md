@@ -2,7 +2,7 @@
 
 layout: post
 
-title: "Chessification of Mathematics"
+title: "Chessification of mathematics"
 
 ---
 

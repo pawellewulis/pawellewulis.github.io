@@ -2,7 +2,7 @@
 
 layout: post
 
-title: "The Hardest Logic Puzzle Ever"
+title: "The hardest logic puzzle ever"
 
 ---
 
