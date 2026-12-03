@@ -147,3 +147,11 @@ In 2022, it was discovered that a strategy called the cyclic attack catches Kata
 What about tackling KataGo without any "trickery"? A few months ago, Shin Jin-seo challenged the machine with a 2-stone handicap and won 2–1, a feat considered impossible by some. The pro also expressed willingness to push further.
 
 What moral does this story bring to mathematicians? Perhaps too early to tell, but personally I'd like a scenario where machines can bleed too.
+
+
+<!-- 
+<hr>
+<div style="height: 1.0em;"></div>
+
+
+I wrote this post inspired by conversations with Tomasz Odrzygóźdź and Piotr Pakosz. Thanks, lads! -->
