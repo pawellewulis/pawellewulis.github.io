@@ -10,7 +10,7 @@ title: "The hardest logic puzzle ever"
      alt="Front Image"
      style="max-width: 800px; width: 100%; display: block; margin: 1.5em auto;">
 
-The puzzle once baptized as the hardest logic puzzle ever was described in an article by George Boolos, published in *The Harvard Review of Philosophy* in 1996, where Raymond Smullyan is mentioned in the very first sentence as its author. Who was the first to call it 'the hardest ever' isn't entirely straightforward. The challenge:
+The puzzle once baptized as the hardest logic puzzle ever was described in an article by George Boolos, published in *The Harvard Review of Philosophy* in 1996, where Raymond Smullyan is mentioned in the very first sentence as its author. Who was the first to call it 'the hardest ever' isn't entirely straightforward. Anyway, the challenge:
 
 <div style="border: 2px solid black; padding: 12px; margin: 1.5em 0;">
   <em>
