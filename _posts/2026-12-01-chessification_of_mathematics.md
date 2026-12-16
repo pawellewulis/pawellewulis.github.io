@@ -109,15 +109,15 @@ Anyway, at the very least, most of these issues now seem to be conquered, so app
 
 The related claim is that AI excels at combining the existing tools and frameworks in an extremely clever way. Of course, many now dismiss such a view as a way to 'cope' with reality and seem convinced that machines will soon be able to go beyond just that (or perhaps already did, depending on how strictly we understand "theory building"). We're left with the following questions:
 
-- Will AI be able to create coherent and fully fledged mathematical theories?
+- Will LLMs be able to create coherent and fully fledged mathematical theories?
 
-- Does AI **need** mathematical theories to make progress? In other words, could it hypothetically derive all these very clever solutions starting with nothing more than the basic axioms of mathematics? 
+- Does an LLM **need** mathematical theories to make progress? In other words, could it hypothetically derive all these very clever solutions starting with nothing more than the basic axioms of mathematics? 
 
 I reckon that yet another chess analogy may fit here: if problem solving is akin to tactics, then theory building resembles strategy. In other words, proving a theorem is a very specific "aim for the head" kind of task, while theories are about establishing firm foundations for future attempts. Identifying meaningful definitions and relationships between notions can result in, say, a 100-page proof being reduced to a significantly shorter one.
 
 Are mathematical theories intermediate constructs, the same way openings, fianchettos, or pawn structures are in chess? 
 
-Regardless of what the answers to these questions are, the uncanny ability of AI to combine the existing tools suggests that our accumulated mathematical knowledge might have been strongly star-shaped.  
+Regardless of what the answers to these questions are, the uncanny ability of LLMs to combine the existing tools suggests that our accumulated mathematical knowledge might have been strongly star-shaped.  
 
 <figure style="max-width: 800px; margin: 0 auto; text-align: center;">
   <img src="/assets/img/chessification/convex_hull.png"
