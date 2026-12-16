@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="http://localhost:4000/feed.xml" rel="self" type="application/atom+xml" /><link href="http://localhost:4000/" rel="alternate" type="text/html" /><updated>2026-12-16T23:08:16+01:00</updated><id>http://localhost:4000/feed.xml</id><author><name>Paweł</name></author><entry><title type="html">Chessification of mathematics</title><link href="http://localhost:4000/2026/12/01/chessification_of_mathematics.html" rel="alternate" type="text/html" title="Chessification of mathematics" /><published>2026-12-01T00:00:00+01:00</published><updated>2026-12-01T00:00:00+01:00</updated><id>http://localhost:4000/2026/12/01/chessification_of_mathematics</id><content type="html" xml:base="http://localhost:4000/2026/12/01/chessification_of_mathematics.html"><![CDATA[<figure style="max-width: 800px; margin: 1.5em auto; text-align: right;">
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="http://localhost:4000/feed.xml" rel="self" type="application/atom+xml" /><link href="http://localhost:4000/" rel="alternate" type="text/html" /><updated>2026-12-16T23:09:08+01:00</updated><id>http://localhost:4000/feed.xml</id><author><name>Paweł</name></author><entry><title type="html">Chessification of mathematics</title><link href="http://localhost:4000/2026/12/01/chessification_of_mathematics.html" rel="alternate" type="text/html" title="Chessification of mathematics" /><published>2026-12-01T00:00:00+01:00</published><updated>2026-12-01T00:00:00+01:00</updated><id>http://localhost:4000/2026/12/01/chessification_of_mathematics</id><content type="html" xml:base="http://localhost:4000/2026/12/01/chessification_of_mathematics.html"><![CDATA[<figure style="max-width: 800px; margin: 1.5em auto; text-align: right;">
   <img src="/assets/img/chessification/the_turk_3.png" alt="Pollsters vs Polymarket" style="width: 100%; display: block;" />
   <figcaption style="font-size: 0.8em; color: #000;">
     Antoni Uniechowski, <em>Napoleon Playing Chess Against the Mechanical Turk</em> (1956)
@@ -98,7 +98,7 @@ We could also cover the necessity of interacting with the physical world to prog
     <p>Will LLMs be able to create coherent and fully fledged mathematical theories?</p>
   </li>
   <li>
-    <p>Does an LLM <strong>need</strong> mathematical theories to make progress? In other words, could it hypothetically derive all these very clever solutions starting with nothing more than the basic axioms of mathematics?</p>
+    <p>Do LLMs <strong>need</strong> mathematical theories to make progress? In other words, could it hypothetically derive all these very clever solutions starting with nothing more than the basic axioms of mathematics?</p>
   </li>
 </ul>
 

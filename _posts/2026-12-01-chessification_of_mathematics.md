@@ -111,7 +111,7 @@ The related claim is that AI excels at combining the existing tools and framewor
 
 - Will LLMs be able to create coherent and fully fledged mathematical theories?
 
-- Does an LLM **need** mathematical theories to make progress? In other words, could it hypothetically derive all these very clever solutions starting with nothing more than the basic axioms of mathematics? 
+- Do LLMs **need** mathematical theories to make progress? In other words, could it hypothetically derive all these very clever solutions starting with nothing more than the basic axioms of mathematics? 
 
 I reckon that yet another chess analogy may fit here: if problem solving is akin to tactics, then theory building resembles strategy. In other words, proving a theorem is a very specific "aim for the head" kind of task, while theories are about establishing firm foundations for future attempts. Identifying meaningful definitions and relationships between notions can result in, say, a 100-page proof being reduced to a significantly shorter one.
 
