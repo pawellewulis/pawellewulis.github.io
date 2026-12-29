@@ -17,7 +17,7 @@ title: "Pollsters vs Polymarket"
 
 The great battle between statistics against the wisdom of the crowd. Who wins?
 
-Recently, I came across a paper *"Are Betting Markets Better than Polling in Predicting Political Elections?"* written by Cutting, Hughes-Berheim, Johnson, Baroud, and Brett Goldstein. The authors analyzed the accuracy of polls conducted during the 2024 Trump vs Harris US election and compare it to the probability of winning for each of the candidates implied by Polymarket.
+Recently, I came across a paper *"Are Betting Markets Better than Polling in Predicting Political Elections?"* written by Cutting, Hughes-Berheim, Johnson, Baroud, and Goldstein. The authors analyzed the accuracy of polls conducted during the 2024 Trump vs Harris US election and compare it to the probability of winning for each of the candidates implied by Polymarket.
 
 The case of the US elections suggested that people might have been 'onto something' and perhaps were (consciously or not) aware of some subtleties undetectable via traditional polling methods. On the other hand, though, they might've simply been lucky. I genuinely couldn't tell, so I decided to put this hypothesis to a little test.
 
