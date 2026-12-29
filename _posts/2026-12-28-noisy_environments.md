@@ -45,9 +45,10 @@ Ok, but is predicting tokens enough to solve problems like the weak Birch and Sw
   </figcaption>
 </figure>
 
-While the exact recipe for the cookie is hidden in the dungeons of AI labs, the general idea is not so secret. The key move is to change the training objective. In general, once we've got a reasonably strong LLM, we can abandon predicting the next token and start rewarding a model specifically for providing correct math proofs instead. Ask a model to solve some problem, check the proof, modify $\theta$ accordingly, rinse & repeat. Once you reach a certain power level, tackle a big problem and try an unfathomable number of possible approaches. Still, easier said than done; otherwise, it wouldn't take a major AI lab and a lot of money to get there.
+While the exact recipe for the cookie is hidden in the dungeons of AI labs, the general idea is not so secret. The key move is to change the training objective. In general, once we've got a reasonably strong LLM, we can stop rewarding a model for predicting the next token and instead start giving it points specifically for providing correct math proofs. Ask a model to solve some problem, check the proof, modify $\theta$ accordingly, rinse & repeat. Once you reach a certain power level, tackle a big problem and try an unfathomable number of possible approaches. Still, easier said than done; otherwise, it wouldn't take a major AI lab and a lot of money to get there.
 
-Obtaining these very long proofs of extremely difficult problems could remain out of reach without automatic verification. The longer an argument gets, the more opportunities for silly errors to occur. Mathematics remains special in the sense that we have tools to force models to stay on track. 
+Obtaining these very long proofs of extremely difficult problems could remain out of reach without automatic verification. The longer an argument gets, the more opportunities for silly errors to occur. Mathematics has this nice property that we have tools forcing models to stay on track. 
+
 
 <!-- Start with easier problems first. Over time, once the model gets stronger, feed it with something more challenging. -->
 
@@ -80,7 +81,7 @@ An answer commonly heard is:
 
 Well, perhaps they will. The point here is not to prove impossibility but to show that conquering other disciplines might not be as straightforward as many seem to believe. Currently known approaches are suitable for domains where precision and rigour matter the most. Achieving a similarly high level in environments ruled by loose heuristics is a different kind of challenge. 
 
-To elaborate a bit, the challenge is twofold: data quantity/quality and target quality. For instance, in mathematics there are ways to automatically generate problems for engines to solve and the target is very clear: get a correct proof. Trading is the opposite:
+To elaborate a bit, the challenge is twofold: data quantity/quality and goal quality. For instance, in mathematics there are ways to automatically generate problems for engines to solve and the goal is very clear: get a correct proof. Trading is the opposite:
 
 - The relevant training data is sparse due to unstable market regimes.
 - There is no obvious goal. While “make money, bro” might be a tempting proxy, it would instantly prompt a model to ignore tail risks and, for example, simply sell options like a maniac. Good ol’ Goodhart’s law strikes back.

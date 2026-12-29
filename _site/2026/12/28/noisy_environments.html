@@ -99,9 +99,9 @@
   </figcaption>
 </figure>
 
-<p>While the exact recipe for the cookie is hidden in the dungeons of AI labs, the general idea is not so secret. The key move is to change the training objective. In general, once we’ve got a reasonably strong LLM, we can abandon predicting the next token and start rewarding a model specifically for providing correct math proofs instead. Ask a model to solve some problem, check the proof, modify $\theta$ accordingly, rinse &amp; repeat. Once you reach a certain power level, tackle a big problem and try an unfathomable number of possible approaches. Still, easier said than done; otherwise, it wouldn’t take a major AI lab and a lot of money to get there.</p>
+<p>While the exact recipe for the cookie is hidden in the dungeons of AI labs, the general idea is not so secret. The key move is to change the training objective. In general, once we’ve got a reasonably strong LLM, we can stop rewarding a model for predicting the next token and instead start giving it points specifically for providing correct math proofs. Ask a model to solve some problem, check the proof, modify $\theta$ accordingly, rinse &amp; repeat. Once you reach a certain power level, tackle a big problem and try an unfathomable number of possible approaches. Still, easier said than done; otherwise, it wouldn’t take a major AI lab and a lot of money to get there.</p>
 
-<p>Obtaining these very long proofs of extremely difficult problems could remain out of reach without automatic verification. The longer an argument gets, the more opportunities for silly errors to occur. Mathematics remains special in the sense that we have tools to force models to stay on track.</p>
+<p>Obtaining these very long proofs of extremely difficult problems could remain out of reach without automatic verification. The longer an argument gets, the more opportunities for silly errors to occur. Mathematics has this nice property that we have tools forcing models to stay on track.</p>
 
 <!-- Start with easier problems first. Over time, once the model gets stronger, feed it with something more challenging. -->
 
@@ -132,7 +132,7 @@ It's yet to be demonstrated that a similar RL/LLM combo extends well to other ar
 
 <p>Well, perhaps they will. The point here is not to prove impossibility but to show that conquering other disciplines might not be as straightforward as many seem to believe. Currently known approaches are suitable for domains where precision and rigour matter the most. Achieving a similarly high level in environments ruled by loose heuristics is a different kind of challenge.</p>
 
-<p>To elaborate a bit, the challenge is twofold: data quantity/quality and target quality. For instance, in mathematics there are ways to automatically generate problems for engines to solve and the target is very clear: get a correct proof. Trading is the opposite:</p>
+<p>To elaborate a bit, the challenge is twofold: data quantity/quality and goal quality. For instance, in mathematics there are ways to automatically generate problems for engines to solve and the goal is very clear: get a correct proof. Trading is the opposite:</p>
 
 <ul>
   <li>The relevant training data is sparse due to unstable market regimes.</li>
